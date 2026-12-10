@@ -1,8 +1,8 @@
 {
   "runner": "windows-x64-headed-stable",
   "date": "2026-10-19",
-  "started_at": "2026-10-19T10:55:46+00:00",
-  "finished_at": "2026-10-19T10:56:59+00:00",
+  "started_at": "2026-10-19T10:56:08+00:00",
+  "finished_at": "2026-10-19T10:57:20+00:00",
   "environment": {
     "os": "windows",
     "os_release": "Windows-10-10.0.26100-SP0",
@@ -13,9 +13,9 @@
     "chrome_channel": "stable",
     "ci": {
       "provider": "github-actions",
-      "run_id": "39240822344",
-      "run_url": "https://github.com/Minaz89/stealth-browser-mcp/actions/runs/39240822344",
-      "commit": "534ab3c8a5841edca92064e5a92f82d9131f394d",
+      "run_id": "39240861850",
+      "run_url": "https://github.com/vibheksoni/stealth-browser-mcp/actions/runs/39240861850",
+      "commit": "ba95cca933c8e90bfeaa515c1d05dad2927794e6",
       "event": "schedule",
       "runner_image": "win25-vs2026"
     },
@@ -69,10 +69,10 @@
           "--disable-session-crashed-bubble",
           "--disable-features=IsolateOrigins,site-per-process",
           "--remote-debugging-host=127.0.0.1",
-          "--remote-debugging-port=58748"
+          "--remote-debugging-port=63345"
         ]
       },
-      "duration_seconds": 5.02,
+      "duration_seconds": 4.72,
       "error": null
     },
     {
@@ -201,7 +201,7 @@
           24
         ]
       },
-      "duration_seconds": 5.98,
+      "duration_seconds": 5.76,
       "error": null
     },
     {
@@ -240,7 +240,7 @@
       "details": {
         "webgl_renderer": "Stealth Benchmark Renderer"
       },
-      "duration_seconds": 6.56,
+      "duration_seconds": 6.17,
       "error": null
     },
     {
@@ -272,13 +272,13 @@
           "name": "mouse moved before click",
           "passed": true,
           "critical": false,
-          "value": 6
+          "value": 3
         },
         {
           "name": "button held for a moment",
           "passed": true,
           "critical": false,
-          "value": 53.4
+          "value": 36.7
         },
         {
           "name": "key events are trusted",
@@ -312,11 +312,11 @@
         }
       ],
       "details": {
-        "press_ms": 53.4,
-        "mouse_moves": 6,
+        "press_ms": 36.7,
+        "mouse_moves": 3,
         "injected_nodes": 0
       },
-      "duration_seconds": 5.88,
+      "duration_seconds": 5.58,
       "error": null
     },
     {
@@ -547,7 +547,7 @@
         "SEQUENTUM": "ok",
         "VIDEO_CODECS": "ok"
       },
-      "duration_seconds": 9.98,
+      "duration_seconds": 9.42,
       "error": null
     },
     {
@@ -603,7 +603,7 @@
         "Plugins Length (Old)": "5",
         "Languages (Old)": "en-US,en"
       },
-      "duration_seconds": 9.12,
+      "duration_seconds": 8.42,
       "error": null
     },
     {
@@ -638,7 +638,7 @@
         "headless_percent": 0,
         "stealth_percent": 0
       },
-      "duration_seconds": 9.12,
+      "duration_seconds": 9.8,
       "error": null
     },
     {
@@ -660,7 +660,7 @@
         "title": "nowsecure.nl",
         "waited_seconds": 0.0
       },
-      "duration_seconds": 5.67,
+      "duration_seconds": 5.56,
       "error": null
     },
     {
@@ -705,13 +705,13 @@
       "details": {
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
         "http_version": "h2",
-        "ja3_hash": "b1913d1dca09dfab244f11c875fc5b52",
+        "ja3_hash": "4aca6d80a426513bfbdca15388381419",
         "ja4": "t13d1517h2_8daaf6152771_cb7bf5808d99",
         "peetprint_hash": "fc97c1cdfb1409c9a9326c1b726d1dee",
         "akamai_fingerprint": "1:65536;2:0;4:6291456;6:262144|15663105|0|m,a,s,p",
         "akamai_fingerprint_hash": "52d84b11737d980aef856699f885ca86"
       },
-      "duration_seconds": 5.97,
+      "duration_seconds": 5.66,
       "error": null
     }
   ],

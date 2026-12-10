@@ -1,8 +1,8 @@
 {
   "runner": "linux-x64-headless-previous",
   "date": "2026-12-07",
-  "started_at": "2026-12-07T17:13:42+00:00",
-  "finished_at": "2026-12-07T17:14:01+00:00",
+  "started_at": "2026-12-07T17:15:21+00:00",
+  "finished_at": "2026-12-07T17:15:42+00:00",
   "environment": {
     "os": "linux",
     "os_release": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
@@ -13,9 +13,9 @@
     "chrome_channel": "previous",
     "ci": {
       "provider": "github-actions",
-      "run_id": "47876081279",
-      "run_url": "https://github.com/Minaz89/stealth-browser-mcp/actions/runs/47876081279",
-      "commit": "853abc8432c0ee4525ac1ece1a3e3f40bdd4b20a",
+      "run_id": "47876410208",
+      "run_url": "https://github.com/vibheksoni/stealth-browser-mcp/actions/runs/47876410208",
+      "commit": "d5fbeabcc3af36e5ce70995bf30a38ec7dc6c80e",
       "event": "schedule",
       "runner_image": "ubuntu26"
     },
@@ -71,10 +71,10 @@
           "--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
           "--headless=new",
           "--remote-debugging-host=127.0.0.1",
-          "--remote-debugging-port=59121"
+          "--remote-debugging-port=58313"
         ]
       },
-      "duration_seconds": 0.57,
+      "duration_seconds": 0.62,
       "error": null
     },
     {
@@ -192,8 +192,8 @@
           1080
         ],
         "outer_size_at_load": [
-          1920,
-          1080
+          0,
+          0
         ],
         "screen": [
           800,
@@ -201,7 +201,7 @@
           24
         ]
       },
-      "duration_seconds": 1.18,
+      "duration_seconds": 1.36,
       "error": null
     },
     {
@@ -240,7 +240,7 @@
       "details": {
         "webgl_renderer": "Stealth Benchmark Renderer"
       },
-      "duration_seconds": 1.83,
+      "duration_seconds": 1.89,
       "error": null
     },
     {
@@ -272,13 +272,13 @@
           "name": "mouse moved before click",
           "passed": true,
           "critical": false,
-          "value": 4
+          "value": 6
         },
         {
           "name": "button held for a moment",
           "passed": true,
           "critical": false,
-          "value": 55.7
+          "value": 83.9
         },
         {
           "name": "key events are trusted",
@@ -312,11 +312,11 @@
         }
       ],
       "details": {
-        "press_ms": 55.7,
-        "mouse_moves": 4,
+        "press_ms": 83.9,
+        "mouse_moves": 6,
         "injected_nodes": 0
       },
-      "duration_seconds": 1.46,
+      "duration_seconds": 1.39,
       "error": null
     },
     {
@@ -547,7 +547,7 @@
         "SEQUENTUM": "ok",
         "VIDEO_CODECS": "ok"
       },
-      "duration_seconds": 4.45,
+      "duration_seconds": 5.09,
       "error": null
     },
     {
@@ -603,7 +603,7 @@
         "Plugins Length (Old)": "5",
         "Languages (Old)": "en-US,en"
       },
-      "duration_seconds": 3.83,
+      "duration_seconds": 4.02,
       "error": null
     },
     {
@@ -638,7 +638,7 @@
         "headless_percent": 0,
         "stealth_percent": 0
       },
-      "duration_seconds": 1.71,
+      "duration_seconds": 1.69,
       "error": null
     },
     {
@@ -660,7 +660,7 @@
         "title": "nowsecure.nl",
         "waited_seconds": 0.0
       },
-      "duration_seconds": 1.17,
+      "duration_seconds": 1.31,
       "error": null
     },
     {
@@ -705,13 +705,13 @@
       "details": {
         "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
         "http_version": "h2",
-        "ja3_hash": "6c67bad003347d148e0607eea6af2c85",
+        "ja3_hash": "821c58ad5897d7d93528d833abb6bede",
         "ja4": "t13d1518h2_8daaf6152771_4980c97edce0",
         "peetprint_hash": "493a80d6a4267c7820685d29d92aa946",
         "akamai_fingerprint": "1:65536;2:0;4:6291456;6:262144|15663105|0|m,a,s,p",
         "akamai_fingerprint_hash": "52d84b11737d980aef856699f885ca86"
       },
-      "duration_seconds": 0.93,
+      "duration_seconds": 1.55,
       "error": null
     }
   ],

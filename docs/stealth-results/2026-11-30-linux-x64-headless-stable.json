@@ -1,11 +1,11 @@
 {
   "runner": "linux-x64-headless-stable",
   "date": "2026-11-30",
-  "started_at": "2026-11-30T17:06:24+00:00",
-  "finished_at": "2026-11-30T17:07:18+00:00",
+  "started_at": "2026-11-30T17:07:32+00:00",
+  "finished_at": "2026-11-30T17:08:22+00:00",
   "environment": {
     "os": "linux",
-    "os_release": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.43",
+    "os_release": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
     "arch": "x64",
     "python": "3.11.18",
     "nodriver": "0.47.0",
@@ -13,9 +13,9 @@
     "chrome_channel": "stable",
     "ci": {
       "provider": "github-actions",
-      "run_id": "46469403794",
-      "run_url": "https://github.com/Minaz89/stealth-browser-mcp/actions/runs/46469403794",
-      "commit": "93f4a687dad34b4991fb6b8a2309ccb093cc1814",
+      "run_id": "46469645147",
+      "run_url": "https://github.com/vibheksoni/stealth-browser-mcp/actions/runs/46469645147",
+      "commit": "a91f9d8b1485a356a7931cfb05d647f908ab0d04",
       "event": "schedule",
       "runner_image": "ubuntu26"
     },
@@ -71,10 +71,10 @@
           "--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
           "--headless=new",
           "--remote-debugging-host=127.0.0.1",
-          "--remote-debugging-port=33451"
+          "--remote-debugging-port=55913"
         ]
       },
-      "duration_seconds": 0.45,
+      "duration_seconds": 0.51,
       "error": null
     },
     {
@@ -203,7 +203,7 @@
           24
         ]
       },
-      "duration_seconds": 1.44,
+      "duration_seconds": 1.57,
       "error": null
     },
     {
@@ -242,7 +242,7 @@
       "details": {
         "webgl_renderer": "Stealth Benchmark Renderer"
       },
-      "duration_seconds": 1.6,
+      "duration_seconds": 1.64,
       "error": null
     },
     {
@@ -280,7 +280,7 @@
           "name": "button held for a moment",
           "passed": true,
           "critical": false,
-          "value": 57.5
+          "value": 90.5
         },
         {
           "name": "key events are trusted",
@@ -314,11 +314,11 @@
         }
       ],
       "details": {
-        "press_ms": 57.5,
+        "press_ms": 90.5,
         "mouse_moves": 6,
         "injected_nodes": 0
       },
-      "duration_seconds": 1.17,
+      "duration_seconds": 1.42,
       "error": null
     },
     {
@@ -549,7 +549,7 @@
         "SEQUENTUM": "ok",
         "VIDEO_CODECS": "ok"
       },
-      "duration_seconds": 5.64,
+      "duration_seconds": 5.44,
       "error": null
     },
     {
@@ -605,7 +605,7 @@
         "Plugins Length (Old)": "5",
         "Languages (Old)": "en-US,en"
       },
-      "duration_seconds": 3.93,
+      "duration_seconds": 3.95,
       "error": null
     },
     {
@@ -640,7 +640,7 @@
         "headless_percent": 0,
         "stealth_percent": 0
       },
-      "duration_seconds": 1.61,
+      "duration_seconds": 2.07,
       "error": null
     },
     {
@@ -662,7 +662,7 @@
         "title": "nowsecure.nl | 522: Connection timed out",
         "waited_seconds": 0.0
       },
-      "duration_seconds": 20.04,
+      "duration_seconds": 20.34,
       "error": null
     },
     {
@@ -707,13 +707,13 @@
       "details": {
         "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
         "http_version": "h2",
-        "ja3_hash": "3ae6fa4f2dc7a023c3554abc55c39f64",
+        "ja3_hash": "869917373c5072c091617ea55eda482d",
         "ja4": "t13d1517h2_8daaf6152771_cb7bf5808d99",
         "peetprint_hash": "fc97c1cdfb1409c9a9326c1b726d1dee",
         "akamai_fingerprint": "1:65536;2:0;4:6291456;6:262144|15663105|0|m,a,s,p",
         "akamai_fingerprint_hash": "52d84b11737d980aef856699f885ca86"
       },
-      "duration_seconds": 0.67,
+      "duration_seconds": 0.89,
       "error": null
     }
   ],
