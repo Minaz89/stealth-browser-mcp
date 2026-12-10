@@ -1,8 +1,8 @@
 {
   "runner": "windows-x64-headless-stable",
   "date": "2026-11-02",
-  "started_at": "2026-11-02T13:39:43+00:00",
-  "finished_at": "2026-11-02T13:41:18+00:00",
+  "started_at": "2026-11-02T13:39:44+00:00",
+  "finished_at": "2026-11-02T13:41:22+00:00",
   "environment": {
     "os": "windows",
     "os_release": "Windows-10-10.0.26100-SP0",
@@ -13,9 +13,9 @@
     "chrome_channel": "stable",
     "ci": {
       "provider": "github-actions",
-      "run_id": "41454753646",
-      "run_url": "https://github.com/Minaz89/stealth-browser-mcp/actions/runs/41454753646",
-      "commit": "e1f83ccee11bf3d7b6a96d27c82bb8b4c9d7dc87",
+      "run_id": "41454747092",
+      "run_url": "https://github.com/vibheksoni/stealth-browser-mcp/actions/runs/41454747092",
+      "commit": "7e6a81c9bd7a7376816e04454065636c51789b3f",
       "event": "schedule",
       "runner_image": "win25-vs2026"
     },
@@ -71,10 +71,10 @@
           "--user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
           "--headless=new",
           "--remote-debugging-host=127.0.0.1",
-          "--remote-debugging-port=56982"
+          "--remote-debugging-port=65339"
         ]
       },
-      "duration_seconds": 4.59,
+      "duration_seconds": 4.55,
       "error": null
     },
     {
@@ -203,7 +203,7 @@
           24
         ]
       },
-      "duration_seconds": 5.53,
+      "duration_seconds": 6.49,
       "error": null
     },
     {
@@ -242,7 +242,7 @@
       "details": {
         "webgl_renderer": "Stealth Benchmark Renderer"
       },
-      "duration_seconds": 6.2,
+      "duration_seconds": 6.5,
       "error": null
     },
     {
@@ -280,7 +280,7 @@
           "name": "button held for a moment",
           "passed": true,
           "critical": false,
-          "value": 41.3
+          "value": 81.7
         },
         {
           "name": "key events are trusted",
@@ -314,11 +314,11 @@
         }
       ],
       "details": {
-        "press_ms": 41.3,
+        "press_ms": 81.7,
         "mouse_moves": 6,
         "injected_nodes": 0
       },
-      "duration_seconds": 5.58,
+      "duration_seconds": 5.88,
       "error": null
     },
     {
@@ -549,7 +549,7 @@
         "SEQUENTUM": "ok",
         "VIDEO_CODECS": "ok"
       },
-      "duration_seconds": 9.7,
+      "duration_seconds": 10.08,
       "error": null
     },
     {
@@ -605,7 +605,7 @@
         "Plugins Length (Old)": "5",
         "Languages (Old)": "en-US,en"
       },
-      "duration_seconds": 8.61,
+      "duration_seconds": 9.19,
       "error": null
     },
     {
@@ -640,7 +640,7 @@
         "headless_percent": 0,
         "stealth_percent": 0
       },
-      "duration_seconds": 10.2,
+      "duration_seconds": 9.86,
       "error": null
     },
     {
@@ -649,7 +649,7 @@
       "category": "JS challenge",
       "url": "https://nowsecure.nl/",
       "status": "PASS",
-      "summary": "Reached protected page after 0.0s",
+      "summary": "Reached protected page after 0.1s",
       "checks": [
         {
           "name": "challenge cleared",
@@ -660,9 +660,9 @@
       ],
       "details": {
         "title": "nowsecure.nl",
-        "waited_seconds": 0.0
+        "waited_seconds": 0.1
       },
-      "duration_seconds": 8.56,
+      "duration_seconds": 6.01,
       "error": null
     },
     {
@@ -674,7 +674,7 @@
       "summary": "Could not be measured",
       "checks": [],
       "details": {},
-      "duration_seconds": 22.75,
+      "duration_seconds": 23.56,
       "error": "Timed out after 15s waiting for results"
     }
   ],

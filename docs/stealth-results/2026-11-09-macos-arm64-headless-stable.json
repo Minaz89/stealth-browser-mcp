@@ -1,8 +1,8 @@
 {
   "runner": "macos-arm64-headless-stable",
   "date": "2026-11-09",
-  "started_at": "2026-11-09T14:01:39+00:00",
-  "finished_at": "2026-11-09T14:02:47+00:00",
+  "started_at": "2026-11-09T14:02:12+00:00",
+  "finished_at": "2026-11-09T14:03:54+00:00",
   "environment": {
     "os": "macos",
     "os_release": "macOS-26.7.2-arm64-arm-64bit",
@@ -13,9 +13,9 @@
     "chrome_channel": "stable",
     "ci": {
       "provider": "github-actions",
-      "run_id": "42630616819",
-      "run_url": "https://github.com/Minaz89/stealth-browser-mcp/actions/runs/42630616819",
-      "commit": "fa8edd5825ac3e9c19c66a145023d19ad256d5e0",
+      "run_id": "42630673676",
+      "run_url": "https://github.com/vibheksoni/stealth-browser-mcp/actions/runs/42630673676",
+      "commit": "f14dce3cf5195a4320ce61eb7c6d991054695902",
       "event": "schedule",
       "runner_image": "macos26"
     },
@@ -31,7 +31,7 @@
       "category": "Browser configuration",
       "url": "",
       "status": "PASS",
-      "summary": "18 arguments, none flagged",
+      "summary": "19 arguments, none flagged",
       "checks": [
         {
           "name": "no automation flags",
@@ -68,13 +68,14 @@
           "--disable-search-engine-choice-screen",
           "--disable-session-crashed-bubble",
           "--disable-features=IsolateOrigins,site-per-process",
+          "--disable-features=IsolateOrigins,site-per-process,MacAppCodeSignClone",
           "--user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
           "--headless=new",
           "--remote-debugging-host=127.0.0.1",
-          "--remote-debugging-port=49208"
+          "--remote-debugging-port=49217"
         ]
       },
-      "duration_seconds": 1.36,
+      "duration_seconds": 3.84,
       "error": null
     },
     {
@@ -186,7 +187,7 @@
           "en-US",
           "en"
         ],
-        "hardware_concurrency": 5,
+        "hardware_concurrency": 3,
         "webgl_vendor": "Google Inc. (Apple)",
         "webgl_renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple Paravirtual device, Unspecified Version)",
         "outer_size": [
@@ -203,7 +204,7 @@
           24
         ]
       },
-      "duration_seconds": 3.45,
+      "duration_seconds": 3.76,
       "error": null
     },
     {
@@ -242,7 +243,7 @@
       "details": {
         "webgl_renderer": "Stealth Benchmark Renderer"
       },
-      "duration_seconds": 2.28,
+      "duration_seconds": 4.08,
       "error": null
     },
     {
@@ -274,13 +275,13 @@
           "name": "mouse moved before click",
           "passed": true,
           "critical": false,
-          "value": 3
+          "value": 6
         },
         {
           "name": "button held for a moment",
           "passed": true,
           "critical": false,
-          "value": 88.1
+          "value": 179.7
         },
         {
           "name": "key events are trusted",
@@ -314,11 +315,11 @@
         }
       ],
       "details": {
-        "press_ms": 88.1,
-        "mouse_moves": 3,
+        "press_ms": 179.7,
+        "mouse_moves": 6,
         "injected_nodes": 0
       },
-      "duration_seconds": 1.89,
+      "duration_seconds": 5.42,
       "error": null
     },
     {
@@ -549,7 +550,7 @@
         "SEQUENTUM": "ok",
         "VIDEO_CODECS": "ok"
       },
-      "duration_seconds": 5.69,
+      "duration_seconds": 7.33,
       "error": null
     },
     {
@@ -605,7 +606,7 @@
         "Plugins Length (Old)": "5",
         "Languages (Old)": "en-US,en"
       },
-      "duration_seconds": 4.28,
+      "duration_seconds": 6.82,
       "error": null
     },
     {
@@ -640,7 +641,7 @@
         "headless_percent": 0,
         "stealth_percent": 0
       },
-      "duration_seconds": 4.93,
+      "duration_seconds": 10.63,
       "error": null
     },
     {
@@ -662,7 +663,7 @@
         "title": "nowsecure.nl",
         "waited_seconds": 0.0
       },
-      "duration_seconds": 2.15,
+      "duration_seconds": 4.94,
       "error": null
     },
     {
@@ -707,13 +708,13 @@
       "details": {
         "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
         "http_version": "h2",
-        "ja3_hash": "d037956a60561ebb54e09037410aa2eb",
+        "ja3_hash": "47031471f0f7adc8b6ac3b5bc5d2afea",
         "ja4": "t13d1517h2_8daaf6152771_cb7bf5808d99",
         "peetprint_hash": "fc97c1cdfb1409c9a9326c1b726d1dee",
         "akamai_fingerprint": "1:65536;2:0;4:6291456;6:262144|15663105|0|m,a,s,p",
         "akamai_fingerprint_hash": "52d84b11737d980aef856699f885ca86"
       },
-      "duration_seconds": 1.46,
+      "duration_seconds": 3.06,
       "error": null
     }
   ],

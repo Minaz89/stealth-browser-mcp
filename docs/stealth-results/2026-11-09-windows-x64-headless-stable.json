@@ -1,8 +1,8 @@
 {
   "runner": "windows-x64-headless-stable",
   "date": "2026-11-09",
-  "started_at": "2026-11-09T14:02:25+00:00",
-  "finished_at": "2026-11-09T14:03:40+00:00",
+  "started_at": "2026-11-09T14:02:43+00:00",
+  "finished_at": "2026-11-09T14:03:52+00:00",
   "environment": {
     "os": "windows",
     "os_release": "Windows-10-10.0.26100-SP0",
@@ -13,9 +13,9 @@
     "chrome_channel": "stable",
     "ci": {
       "provider": "github-actions",
-      "run_id": "42630616819",
-      "run_url": "https://github.com/Minaz89/stealth-browser-mcp/actions/runs/42630616819",
-      "commit": "fa8edd5825ac3e9c19c66a145023d19ad256d5e0",
+      "run_id": "42630673676",
+      "run_url": "https://github.com/vibheksoni/stealth-browser-mcp/actions/runs/42630673676",
+      "commit": "f14dce3cf5195a4320ce61eb7c6d991054695902",
       "event": "schedule",
       "runner_image": "win25-vs2026"
     },
@@ -71,10 +71,10 @@
           "--user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
           "--headless=new",
           "--remote-debugging-host=127.0.0.1",
-          "--remote-debugging-port=50529"
+          "--remote-debugging-port=59952"
         ]
       },
-      "duration_seconds": 4.88,
+      "duration_seconds": 4.62,
       "error": null
     },
     {
@@ -203,7 +203,7 @@
           24
         ]
       },
-      "duration_seconds": 5.72,
+      "duration_seconds": 5.41,
       "error": null
     },
     {
@@ -242,7 +242,7 @@
       "details": {
         "webgl_renderer": "Stealth Benchmark Renderer"
       },
-      "duration_seconds": 6.34,
+      "duration_seconds": 5.91,
       "error": null
     },
     {
@@ -280,7 +280,7 @@
           "name": "button held for a moment",
           "passed": true,
           "critical": false,
-          "value": 81.1
+          "value": 78.5
         },
         {
           "name": "key events are trusted",
@@ -314,11 +314,11 @@
         }
       ],
       "details": {
-        "press_ms": 81.1,
+        "press_ms": 78.5,
         "mouse_moves": 6,
         "injected_nodes": 0
       },
-      "duration_seconds": 5.7,
+      "duration_seconds": 5.25,
       "error": null
     },
     {
@@ -549,7 +549,7 @@
         "SEQUENTUM": "ok",
         "VIDEO_CODECS": "ok"
       },
-      "duration_seconds": 10.34,
+      "duration_seconds": 8.89,
       "error": null
     },
     {
@@ -605,7 +605,7 @@
         "Plugins Length (Old)": "5",
         "Languages (Old)": "en-US,en"
       },
-      "duration_seconds": 8.61,
+      "duration_seconds": 7.84,
       "error": null
     },
     {
@@ -640,7 +640,7 @@
         "headless_percent": 0,
         "stealth_percent": 0
       },
-      "duration_seconds": 8.27,
+      "duration_seconds": 9.12,
       "error": null
     },
     {
@@ -649,7 +649,7 @@
       "category": "JS challenge",
       "url": "https://nowsecure.nl/",
       "status": "PASS",
-      "summary": "Reached protected page after 0.1s",
+      "summary": "Reached protected page after 0.0s",
       "checks": [
         {
           "name": "challenge cleared",
@@ -660,9 +660,9 @@
       ],
       "details": {
         "title": "nowsecure.nl",
-        "waited_seconds": 0.1
+        "waited_seconds": 0.0
       },
-      "duration_seconds": 5.7,
+      "duration_seconds": 5.17,
       "error": null
     },
     {
@@ -707,13 +707,13 @@
       "details": {
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
         "http_version": "h2",
-        "ja3_hash": "d666480e4cde23f30c7ad733d65a153d",
+        "ja3_hash": "fc9735df05a3394117568533fd87e8de",
         "ja4": "t13d1517h2_8daaf6152771_cb7bf5808d99",
         "peetprint_hash": "fc97c1cdfb1409c9a9326c1b726d1dee",
         "akamai_fingerprint": "1:65536;2:0;4:6291456;6:262144|15663105|0|m,a,s,p",
         "akamai_fingerprint_hash": "52d84b11737d980aef856699f885ca86"
       },
-      "duration_seconds": 5.25,
+      "duration_seconds": 4.86,
       "error": null
     }
   ],
